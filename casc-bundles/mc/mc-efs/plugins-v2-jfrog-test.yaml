@@ -12,6 +12,8 @@
 #   Its dependency chain is NOT listed here and must be discovered automatically:
 #   performance-signature-ui -> bootstrap4-api -> popper-api (non-CAP, via proxy + mirror), data-tables-api (CAP, from the WAR).
 plugins:
+- id: timestamper
+- id: ansicolor
 - id: agent-maintenance
 - id: antisamy-markup-formatter
 - id: apache-httpcomponents-client-4-api
