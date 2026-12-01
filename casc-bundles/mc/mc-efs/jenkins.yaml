@@ -14,8 +14,7 @@ credentials:
   user: {
     }
 jenkins:
-  systemMessage: "hot reload test B: ${HOTRELOAD_VAR} / ${PROPS_TEST_MARKER}"
-  quietPeriod: 7
+  systemMessage: "hot reload test C: ${HOTRELOAD_VAR} / ${PROPS_TEST_MARKER}"
   authorizationStrategy:
     loggedInUsersCanDoAnything:
       allowAnonymousRead: false
@@ -114,7 +113,7 @@ jenkins:
     all:
       name: "all"
   projectNamingStrategy: "standard"
-  quietPeriod: 5
+  quietPeriod: 9
   remotingSecurity:
     enabled: true
   scmCheckoutRetryCount: 0
