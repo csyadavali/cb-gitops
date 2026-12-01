@@ -660,3 +660,6 @@ items:
           daysToKeep: -1
           numToKeep: 5
   resumeBlocked: false
+- kind: folder
+  name: hotreload-test-a
+  description: "Hot reload test A: created by items.yaml"

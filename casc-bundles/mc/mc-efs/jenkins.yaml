@@ -14,7 +14,7 @@ credentials:
   user: {
     }
 jenkins:
-  systemMessage: "secrets.properties test: ${PROPS_TEST_MARKER}"
+  systemMessage: "hot reload test A: ${PROPS_TEST_MARKER}"
   authorizationStrategy:
     loggedInUsersCanDoAnything:
       allowAnonymousRead: false
