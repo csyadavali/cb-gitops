@@ -1,0 +1,2 @@
+variables:
+  - HOTRELOAD_VAR: "round-b-1"
