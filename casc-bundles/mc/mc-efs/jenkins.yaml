@@ -14,7 +14,8 @@ credentials:
   user: {
     }
 jenkins:
-  systemMessage: "hot reload test A: ${PROPS_TEST_MARKER}"
+  systemMessage: "hot reload test B: ${HOTRELOAD_VAR} / ${PROPS_TEST_MARKER}"
+  quietPeriod: 7
   authorizationStrategy:
     loggedInUsersCanDoAnything:
       allowAnonymousRead: false

@@ -10,3 +10,5 @@ catalog:
   - "plugin-catalog.yaml"
 items:
   - "items.yaml"
+variables:
+  - "variables.yaml"
