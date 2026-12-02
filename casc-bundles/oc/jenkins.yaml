@@ -18,7 +18,7 @@ credentials:
   user: {
     }
 jenkins:
-  systemMessage: "hot reload test O1"
+  systemMessage: "hot reload test O2"
   authorizationStrategy:
     loggedInUsersCanDoAnything:
       allowAnonymousRead: false
