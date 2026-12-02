@@ -14,6 +14,8 @@ credentials:
   user: {
     }
 jenkins:
+  systemMessage: ""
+  quietPeriod: 5
   authorizationStrategy:
     loggedInUsersCanDoAnything:
       allowAnonymousRead: false
