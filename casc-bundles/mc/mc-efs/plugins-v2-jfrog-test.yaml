@@ -14,7 +14,6 @@
 plugins:
 - id: resource-disposer
   url: "https://updates.jenkins.io/download/plugins/resource-disposer/0.24/resource-disposer.hpi"
-  version: "0.24"
 - id: agent-maintenance
 - id: antisamy-markup-formatter
 - id: apache-httpcomponents-client-4-api
