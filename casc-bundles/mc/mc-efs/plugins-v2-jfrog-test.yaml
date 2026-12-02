@@ -13,7 +13,7 @@
 #   performance-signature-ui -> bootstrap4-api -> popper-api (non-CAP, via proxy + mirror), data-tables-api (CAP, from the WAR).
 plugins:
 - id: resource-disposer
-  url: "https://updates.jenkins.io/download/plugins/resource-disposer/0.25/resource-disposer.hpi"
+  url: "https://updates.jenkins.io/download/plugins/resource-disposer/0.24/resource-disposer.hpi"
 - id: agent-maintenance
 - id: antisamy-markup-formatter
 - id: apache-httpcomponents-client-4-api
