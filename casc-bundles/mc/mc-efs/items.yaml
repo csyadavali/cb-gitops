@@ -660,3 +660,16 @@ items:
           daysToKeep: -1
           numToKeep: 5
   resumeBlocked: false
+- kind: pipeline
+  name: durability-max-performance-test
+  description: "Hot reload test: pipeline using the Max Performance durability setting"
+  definition:
+    cpsFlowDefinition:
+      sandbox: true
+      script: |
+        stage('before') { echo 'before reload' }
+        stage('wait') { sleep time: 12, unit: 'MINUTES' }
+        stage('after') { echo 'after reload' }
+  properties:
+  - durabilityHint:
+      hint: PERFORMANCE_OPTIMIZED
